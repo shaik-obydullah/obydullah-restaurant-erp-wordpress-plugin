@@ -3,7 +3,7 @@
  * Plugin Name: Obydullah Restaurant ERP
  * Plugin URI: https://obydullah.com/project/restaurant-micro-erp
  * Description: A complete restaurant management system with branches, employees, suppliers, purchases, accounting, kitchen operations, and reports.
- * Version: 1.0.0
+ * Version: 1.0.1
  * Author: Shaik Obydullah
  * Author URI: https://obydullah.com
  * License: GPLv2 or later
@@ -21,7 +21,7 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
-define('ORERP_VERSION', '1.0.0');
+define('ORERP_VERSION', '1.0.1');
 define('ORERP_PATH', plugin_dir_path(__FILE__));
 define('ORERP_URL', plugin_dir_url(__FILE__));
 define('ORERP_BASENAME', plugin_basename(__FILE__));

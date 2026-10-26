@@ -11,7 +11,7 @@ Everything you need to run a restaurant — multi-branch inventory, employee clo
 [![jQuery](https://img.shields.io/badge/jQuery-3.x-0769AD?logo=jquery&logoColor=white)](https://jquery.com/)
 
 [![License](https://img.shields.io/badge/License-GPL--2.0-blue.svg)](https://www.gnu.org/licenses/gpl-2.0.html)
-[![Version](https://img.shields.io/badge/Version-1.0.0-brightgreen)](https://wordpress.org/plugins/obydullah-restaurant-erp/)
+[![Version](https://img.shields.io/badge/Version-1.0.1-brightgreen)](https://wordpress.org/plugins/obydullah-restaurant-erp/)
 [![WordPress Plugin](https://img.shields.io/badge/WordPress-plugin-blue?logo=wordpress&logoColor=white)](https://wordpress.org/plugins/obydullah-restaurant-erp/)
 [![Tables](https://img.shields.io/badge/Tables-21-orange)]()
 [![Admin Pages](https://img.shields.io/badge/Admin%20Pages-15-2D3436)]()
