@@ -9,7 +9,7 @@
  * License: GPLv2 or later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain: obydullah-restaurant-erp
- * Requires at least: 6.0
+ * Requires at least: 6.5
  * Requires PHP: 8.0
  * Requires Plugins: woocommerce
  * Domain Path: /languages
